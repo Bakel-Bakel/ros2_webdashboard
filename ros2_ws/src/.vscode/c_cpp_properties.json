@@ -1,0 +1,25 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/lordcruise/Documents/upwork/biaTech/practice/ros-developers-open-class-n196--2025-11-09--21736e5b2f64/ros2_ws/install/tc_gazebo_plugins/include/**",
+        "/home/lordcruise/Documents/upwork/biaTech/practice/ros-developers-open-class-n196--2025-11-09--21736e5b2f64/ros2_ws/install/limo_base/include/**",
+        "/home/lordcruise/Documents/upwork/biaTech/practice/ros-developers-open-class-n196--2025-11-09--21736e5b2f64/ros2_ws/install/limo_msgs/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/lordcruise/Documents/upwork/biaTech/practice/ros-developers-open-class-n196--2025-11-09--21736e5b2f64/ros2_ws/src/limo_files/gazebo_plugins_ros_mod/tc_gazebo_plugins/include/**",
+        "/home/lordcruise/Documents/upwork/biaTech/practice/ros-developers-open-class-n196--2025-11-09--21736e5b2f64/ros2_ws/src/limo_files/limo_ros2/limo_base/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

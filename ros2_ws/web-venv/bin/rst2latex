@@ -1,0 +1,9 @@
+#!/bin/sh
+'''exec' /home/lordcruise/Documents/upwork/biaTech/practice/ros-developers-open-class-n196--2025-11-09--21736e5b2f64/ros2_ws/web-venv/bin/python "$0" "$@"
+' '''
+import sys
+from docutils.core import rst2latex
+if __name__ == '__main__':
+    if sys.argv[0].endswith('.exe'):
+        sys.argv[0] = sys.argv[0][:-4]
+    sys.exit(rst2latex())
